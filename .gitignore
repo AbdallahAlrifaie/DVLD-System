@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+# local backups
+*.bak
+*.bak[0-9]
+*.bak_txt
+# saved login data
+data.txt
+*.bak_*
