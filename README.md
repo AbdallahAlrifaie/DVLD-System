@@ -1,5 +1,6 @@
 ﻿# DVLD - Driving & Vehicle License Department
-
+ 
+This is a personal educational project. It is not affiliated with or endorsed by any government.
 A Windows desktop application for managing driving license services: applications, tests, licenses, drivers and users. Built with C# and Windows Forms on a three-layer architecture.
 
 ## Features
