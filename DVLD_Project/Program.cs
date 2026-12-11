@@ -23,7 +23,7 @@ namespace DVLD_Project
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new frmLogin());
             //Application.Run(new frmAddEditLocalDrivingLicenseApplication());
-            //Application.Run(new Add_Edit_PersonInfo());
+            //Application.Run(new frmAddUpdateUser());
         }
     }
 }

@@ -657,7 +657,7 @@ SET IDENTITY_INSERT [dbo].[LocalDrivingLicenseApplications] OFF
 GO
 SET IDENTITY_INSERT [dbo].[People] ON 
 
-INSERT [dbo].[People] ([PersonID], [NationalNo], [FirstName], [SecondName], [ThirdName], [LastName], [DateOfBirth], [Gendor], [Address], [Phone], [Email], [NationalityCountryID], [ImagePath]) VALUES (1, N'N1', N'System', N'', N'', N'Administrator', CAST(N'1990-01-01T00:00:00.000' AS DateTime), 0, N'Sample Street', N'0900000000', N'admin@example.com', 90, NULL)
+INSERT [dbo].[People] ([PersonID], [NationalNo], [FirstName], [SecondName], [ThirdName], [LastName], [DateOfBirth], [Gendor], [Address], [Phone], [Email], [NationalityCountryID], [ImagePath]) VALUES (1033, N'N1', N'Abdallah', N'Mohammed', N'', N'Alrifai', CAST(N'2005-05-01T15:00:06.000' AS DateTime), 1, N'Syria', N'0935219369', N'Abdallahalr912@gmail.com', 169, NULL)
 SET IDENTITY_INSERT [dbo].[People] OFF
 GO
 SET IDENTITY_INSERT [dbo].[TestAppointments] ON 
@@ -677,7 +677,7 @@ SET IDENTITY_INSERT [dbo].[TestTypes] OFF
 GO
 SET IDENTITY_INSERT [dbo].[Users] ON 
 
-INSERT [dbo].[Users] ([UserID], [PersonID], [UserName], [Password], [IsActive]) VALUES (1, 1, N'admin', N'1234', 1)
+INSERT [dbo].[Users] ([UserID], [PersonID], [UserName], [Password], [IsActive]) VALUES (19, 1033, N'User1', N'1234', 1)
 SET IDENTITY_INSERT [dbo].[Users] OFF
 GO
 ALTER TABLE [dbo].[Applications] ADD  CONSTRAINT [DF_Applications_ApplicationStatus]  DEFAULT ((1)) FOR [ApplicationStatus]

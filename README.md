@@ -63,7 +63,7 @@ Shown with sample data.
 4. Update the `path` value used by "Remember me" in `DVLD_BuisnessLayer/clsGlobal.cs` to a folder that exists on your machine.
 5. Set `DVLD_PresentationLayer` as the startup project, then build and run.
 
-Sign in with the user name `admin`. Its starting password is in the `Users` insert near the end of the database script; change it after the first sign-in.
+Sign in with the user name `User1`. Its starting password is in the `Users` insert near the end of the database script; change it after the first sign-in.
 
 ## Known limitations
 
