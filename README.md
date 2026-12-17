@@ -54,7 +54,7 @@ Shown with sample data.
 ## Getting started
 
 1. Clone the repository and open `DVLD_Project.sln` in Visual Studio.
-2. Create the database by running `Database/DVLD_DB.sql` in SQL Server Management Studio. It creates `DVLD_DB` with its tables, views, lookup data and one administrator account.
+2. Create the database by running `Database/DVLD_SeedData.sql` in SQL Server Management Studio. It creates `DVLD_DB` with its tables, views, lookup data and one administrator account.
 3. Set your server name in `DVLD_DataAccessLayer/clsDataAccessSettings.cs`:
 
    ```csharp
